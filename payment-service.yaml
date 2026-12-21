@@ -3,7 +3,7 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/paygrid-payment-db
+    url: jdbc:postgresql://localhost:5432/razorpay-payment-db
     username: ${PSQL_USER}
     password: ${PSQL_PASSWORD}
   cloud:
@@ -73,6 +73,6 @@ spring:
     activate:
       on-profile: k8s
   datasource:
-    url: jdbc:postgresql://postgres.paygrid-core.svc.cluster.local:5432/paygrid-payment-db
+    url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/razorpay-payment-db
     username: payment_user
     password: ${PAYMENT_DB_PASSWORD}
